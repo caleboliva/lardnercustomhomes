@@ -8,7 +8,6 @@ export const site = {
   /** Colin's brokerage, linked from the footer and the Inventory page. */
   brokerage: { name: 'Lardner Group', href: 'https://lardnergroup.com/' },
   social: [
-    { name: 'Facebook', href: 'https://www.facebook.com/dallashomesforsale', icon: 'facebook' },
     { name: 'Instagram', href: 'https://www.instagram.com/lardner_group/', icon: 'instagram' },
   ],
   legal: [
