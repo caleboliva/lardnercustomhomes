@@ -39,7 +39,7 @@ The site is live with real projects, lots and Colin's details. These items are s
 ## Details to confirm
 
 - [ ] **Phone number**: the site uses (844) 527-3637. The old site showed 214-282-3144.
-- [ ] **Facebook link**: `https://www.facebook.com/dallashomesforsale` shows "This content isn't available right now" to visitors who are not logged in to Facebook. Confirm the page is public, or supply the correct address.
+- [ ] **Facebook link**: removed from the footer on 2026-12-21 because `https://www.facebook.com/dallashomesforsale` showed "This content isn't available right now" to visitors. To bring it back, add the correct public page address to `site.social` in `src/data/site.ts`.
 - [ ] **Job title**: shown as "CEO", as on the old site.
 
 ## To do
